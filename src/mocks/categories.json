@@ -1,0 +1,10 @@
+[
+  { "id": "cat-design", "name": "Design de Produto", "slug": "design-de-produto", "icon": "layout", "color": "#6366F1", "coursesCount": 2, "description": "Do problema à interface entregue." },
+  { "id": "cat-code", "name": "Programação", "slug": "programacao", "icon": "code", "color": "#0EA5E9", "coursesCount": 2, "description": "Front-end, back-end e boas práticas." },
+  { "id": "cat-ux", "name": "UX Research", "slug": "ux-research", "icon": "search", "color": "#10B981", "coursesCount": 1, "description": "Descubra o que o usuário realmente precisa." },
+  { "id": "cat-motion", "name": "Motion Design", "slug": "motion-design", "icon": "play", "color": "#EC4899", "coursesCount": 1, "description": "Interfaces que se movem com propósito." },
+  { "id": "cat-photo", "name": "Fotografia", "slug": "fotografia", "icon": "camera", "color": "#F97316", "coursesCount": 1, "description": "Luz, composição e edição." },
+  { "id": "cat-illustration", "name": "Ilustração", "slug": "ilustracao", "icon": "pen", "color": "#A855F7", "coursesCount": 1, "description": "Traço digital e estilo próprio." },
+  { "id": "cat-business", "name": "Negócios", "slug": "negocios", "icon": "briefcase", "color": "#14B8A6", "coursesCount": 1, "description": "Carreira, precificação e clientes." },
+  { "id": "cat-data", "name": "Dados", "slug": "dados", "icon": "chart", "color": "#F59E0B", "coursesCount": 1, "description": "Métricas que orientam decisões." }
+]

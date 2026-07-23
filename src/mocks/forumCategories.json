@@ -1,0 +1,8 @@
+[
+  { "id": "fc-avisos", "name": "Avisos", "slug": "avisos", "color": "#F59E0B", "description": "Comunicados da equipe e novidades da plataforma." },
+  { "id": "fc-duvidas", "name": "Dúvidas", "slug": "duvidas", "color": "#6366F1", "description": "Travou em alguma aula? Pergunte aqui." },
+  { "id": "fc-feedback", "name": "Feedback de projeto", "slug": "feedback-de-projeto", "color": "#EC4899", "description": "Compartilhe seu trabalho e receba crítica construtiva." },
+  { "id": "fc-carreira", "name": "Carreira", "slug": "carreira", "color": "#10B981", "description": "Processos seletivos, portfólio e transição de área." },
+  { "id": "fc-recursos", "name": "Recursos", "slug": "recursos", "color": "#0EA5E9", "description": "Ferramentas, links e materiais que valem a pena." },
+  { "id": "fc-offtopic", "name": "Bate-papo", "slug": "bate-papo", "color": "#A855F7", "description": "Conversa livre entre estudantes." }
+]

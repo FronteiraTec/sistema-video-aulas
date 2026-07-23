@@ -1,0 +1,248 @@
+[
+  {
+    "id": "cm-1",
+    "lessonId": "l-1-3-1",
+    "userId": "u-101",
+    "parentId": null,
+    "body": "Essa aula resolveu uma discussão que eu tenho com meu time há meses. A gente pulava direto para o wireframe e depois passava duas semanas refazendo porque ninguém tinha combinado o fluxo. Vou levar a notação de erro e estado vazio para a próxima sprint.",
+    "createdAt": "2026-07-20T14:22:00Z",
+    "likes": 34,
+    "likedByMe": true
+  },
+  {
+    "id": "cm-2",
+    "lessonId": "l-1-3-1",
+    "userId": "u-1",
+    "parentId": "cm-1",
+    "body": "Exatamente esse é o ponto, Júlia. O fluxo é barato de mudar; a tela já custa caro. Se o time resistir, proponha como experimento em um projeto só — costuma convencer mais rápido do que argumento.",
+    "createdAt": "2026-07-20T16:05:00Z",
+    "likes": 28,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-3",
+    "lessonId": "l-1-3-1",
+    "userId": "u-104",
+    "parentId": "cm-1",
+    "body": "Também passei por isso. O que funcionou aqui foi transformar o fluxo em um artefato de aprovação: ninguém abre o Figma antes do fluxo estar assinado.",
+    "createdAt": "2026-07-21T09:14:00Z",
+    "likes": 11,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-4",
+    "lessonId": "l-1-3-1",
+    "userId": "u-102",
+    "parentId": null,
+    "body": "Uma dúvida: em fluxos com muitas ramificações condicionais, você mantém tudo em um só diagrama ou quebra em vários? O meu virou uma teia impossível de ler.",
+    "createdAt": "2026-07-21T11:40:00Z",
+    "likes": 9,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-5",
+    "lessonId": "l-1-3-1",
+    "userId": "u-1",
+    "parentId": "cm-4",
+    "body": "Quebro. Um diagrama por objetivo do usuário, e um mapa de nível alto ligando os objetivos. Se um fluxo não cabe em uma tela de laptop sem zoom, ele está fazendo duas coisas.",
+    "createdAt": "2026-07-21T13:02:00Z",
+    "likes": 22,
+    "likedByMe": true
+  },
+  {
+    "id": "cm-6",
+    "lessonId": "l-1-3-1",
+    "userId": "u-105",
+    "parentId": "cm-5",
+    "body": "A regra da tela sem zoom é ótima. Roubei.",
+    "createdAt": "2026-07-21T15:20:00Z",
+    "likes": 6,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-7",
+    "lessonId": "l-1-3-1",
+    "userId": "u-107",
+    "parentId": null,
+    "body": "O arquivo do Figma da biblioteca de fluxos está com os componentes desatualizados? Aqui os conectores não estão aparecendo como variante.",
+    "createdAt": "2026-07-22T08:12:00Z",
+    "likes": 3,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-8",
+    "lessonId": "l-1-3-1",
+    "userId": "u-109",
+    "parentId": "cm-7",
+    "body": "Oi Fernanda! Republicamos a biblioteca ontem. Dá um \"Reset instance\" ou baixa o arquivo de novo pelo painel de materiais que resolve.",
+    "createdAt": "2026-07-22T09:30:00Z",
+    "likes": 8,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-10",
+    "lessonId": "l-1-1-1",
+    "userId": "u-103",
+    "parentId": null,
+    "body": "Comecei hoje e já gostei da proposta de não pular as partes chatas. É exatamente onde eu costumo travar.",
+    "createdAt": "2026-07-15T19:44:00Z",
+    "likes": 17,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-11",
+    "lessonId": "l-1-1-1",
+    "userId": "u-106",
+    "parentId": null,
+    "body": "Dica para quem está começando: faça o exercício antes de assistir a resolução, mesmo que ache que errou. A diferença de aprendizado é enorme.",
+    "createdAt": "2026-07-16T07:30:00Z",
+    "likes": 41,
+    "likedByMe": true
+  },
+  {
+    "id": "cm-12",
+    "lessonId": "l-1-1-1",
+    "userId": "u-1",
+    "parentId": "cm-11",
+    "body": "É esse o espírito. Obrigada, Rodrigo.",
+    "createdAt": "2026-07-16T10:11:00Z",
+    "likes": 12,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-20",
+    "lessonId": "l-2-2-1",
+    "userId": "u-110",
+    "parentId": null,
+    "body": "A árvore de decisão dessa aula deveria estar impressa na parede de todo time de front-end. Metade das nossas discussões de arquitetura acabaria em cinco minutos.",
+    "createdAt": "2026-07-19T21:05:00Z",
+    "likes": 56,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-21",
+    "lessonId": "l-2-2-1",
+    "userId": "u-102",
+    "parentId": null,
+    "body": "Fiquei na dúvida sobre o caso de estado de formulário grande compartilhado entre etapas. Isso entra em \"externalizar\" ou ainda dá para elevar?",
+    "createdAt": "2026-07-20T10:18:00Z",
+    "likes": 14,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-22",
+    "lessonId": "l-2-2-1",
+    "userId": "u-2",
+    "parentId": "cm-21",
+    "body": "Se as etapas vivem sob a mesma rota pai, eleva e pronto. Se cada etapa é uma rota própria e você quer que a pessoa possa recarregar a página no meio, aí externalizar (ou persistir) passa a valer a complexidade.",
+    "createdAt": "2026-07-20T12:44:00Z",
+    "likes": 31,
+    "likedByMe": true
+  },
+  {
+    "id": "cm-23",
+    "lessonId": "l-2-2-1",
+    "userId": "u-108",
+    "parentId": "cm-22",
+    "body": "Complementando: se persistir, cuidado com dado sensível em localStorage. Já vi CPF salvo assim em produção.",
+    "createdAt": "2026-07-20T14:02:00Z",
+    "likes": 19,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-30",
+    "lessonId": "l-2-1-3",
+    "userId": "u-104",
+    "parentId": null,
+    "body": "Assisti duas vezes. Removi quatro useEffect do meu projeto depois dessa aula e a tela ficou mais rápida e mais previsível.",
+    "createdAt": "2026-07-11T18:26:00Z",
+    "likes": 48,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-31",
+    "lessonId": "l-2-1-3",
+    "userId": "u-105",
+    "parentId": null,
+    "body": "Confesso que eu usava efeito para praticamente tudo. Doeu, mas era necessário.",
+    "createdAt": "2026-07-12T09:03:00Z",
+    "likes": 22,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-40",
+    "lessonId": "l-3-1-2",
+    "userId": "u-101",
+    "parentId": null,
+    "body": "Nomear token pelo papel e não pelo valor parece óbvio depois que alguém fala, mas eu tinha um sistema inteiro com \"azul-500\" espalhado. Refatorar foi doloroso e valeu a pena.",
+    "createdAt": "2026-07-08T16:40:00Z",
+    "likes": 37,
+    "likedByMe": true
+  },
+  {
+    "id": "cm-41",
+    "lessonId": "l-3-1-2",
+    "userId": "u-1",
+    "parentId": "cm-40",
+    "body": "O teste que eu uso: se você lançar um tema escuro amanhã, quantos tokens precisam mudar de nome? Se a resposta for \"vários\", os nomes estão errados.",
+    "createdAt": "2026-07-08T18:15:00Z",
+    "likes": 44,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-42",
+    "lessonId": "l-3-1-2",
+    "userId": "u-110",
+    "parentId": null,
+    "body": "O JSON de tokens anexado já está no formato do Style Dictionary? Consegui importar direto aqui.",
+    "createdAt": "2026-07-09T11:22:00Z",
+    "likes": 8,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-50",
+    "lessonId": "l-3-2-3",
+    "userId": "u-107",
+    "parentId": null,
+    "body": "Como UX Writer, agradeço demais a parte de mensagem de erro. \"Campo inválido\" não ajuda ninguém.",
+    "createdAt": "2026-07-05T13:50:00Z",
+    "likes": 29,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-51",
+    "lessonId": "l-3-2-3",
+    "userId": "u-103",
+    "parentId": null,
+    "body": "Testei com o VoiceOver seguindo a aula e descobri que metade dos meus campos não anunciava o erro. Corrigido.",
+    "createdAt": "2026-07-06T10:05:00Z",
+    "likes": 25,
+    "likedByMe": false
+  },
+
+  {
+    "id": "cm-60",
+    "lessonId": "l-4-1-1",
+    "userId": "u-106",
+    "parentId": null,
+    "body": "\"Animação sem função é ruído\" — vou usar essa frase na próxima revisão de design.",
+    "createdAt": "2026-07-17T20:12:00Z",
+    "likes": 33,
+    "likedByMe": false
+  },
+  {
+    "id": "cm-61",
+    "lessonId": "l-4-1-1",
+    "userId": "u-3",
+    "parentId": "cm-60",
+    "body": "Use à vontade. Só cuidado para não virar desculpa para não animar nada — o outro extremo também prejudica a compreensão.",
+    "createdAt": "2026-07-18T08:40:00Z",
+    "likes": 18,
+    "likedByMe": false
+  }
+]

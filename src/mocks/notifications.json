@@ -1,0 +1,62 @@
+[
+  {
+    "id": "n-1",
+    "type": "reply",
+    "userId": "u-1",
+    "title": "Marina Alves respondeu você",
+    "body": "\"Quebro. Um diagrama por objetivo do usuário, e um mapa de nível alto ligando…\"",
+    "link": "/cursos/c-1/aula/l-1-3-1",
+    "at": "2026-07-22T13:02:00Z",
+    "read": false
+  },
+  {
+    "id": "n-2",
+    "type": "course",
+    "userId": "u-1",
+    "title": "Novo módulo disponível",
+    "body": "Documentação e governança foi adicionado a UI Design Systems na Prática.",
+    "link": "/cursos/c-3",
+    "at": "2026-07-21T12:00:00Z",
+    "read": false
+  },
+  {
+    "id": "n-3",
+    "type": "certificate",
+    "userId": null,
+    "title": "Seu certificado está pronto",
+    "body": "UI Design Systems na Prática — emitido em 20 de julho.",
+    "link": "/perfil",
+    "at": "2026-07-20T16:00:00Z",
+    "read": false
+  },
+  {
+    "id": "n-4",
+    "type": "forum",
+    "userId": "u-104",
+    "title": "Thiago Correia mencionou você",
+    "body": "\"…concordo com o que o Lucas comentou sobre mostrar processo demais.\"",
+    "link": "/forum/t-3",
+    "at": "2026-07-20T09:18:00Z",
+    "read": true
+  },
+  {
+    "id": "n-5",
+    "type": "streak",
+    "userId": null,
+    "title": "12 dias de sequência",
+    "body": "Você está entre os 8% mais constantes da plataforma.",
+    "link": "/perfil",
+    "at": "2026-07-20T08:00:00Z",
+    "read": true
+  },
+  {
+    "id": "n-6",
+    "type": "reply",
+    "userId": "u-110",
+    "title": "Gabriel Antunes curtiu seu comentário",
+    "body": "Em \"Onde o estado deve morar\".",
+    "link": "/cursos/c-2/aula/l-2-2-1",
+    "at": "2026-07-19T17:44:00Z",
+    "read": true
+  }
+]

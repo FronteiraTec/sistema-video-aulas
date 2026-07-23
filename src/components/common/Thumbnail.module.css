@@ -1,0 +1,61 @@
+/* Capa gerada por gradiente — evita depender de imagens externas. */
+
+.thumb {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+
+/* Malha de pontos sutil por cima do gradiente, dá textura sem poluir. */
+.thumb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 14px 14px;
+  opacity: 0.55;
+  z-index: 1;
+}
+
+/* Brilho diagonal que se desloca no hover do card. */
+.thumb::before {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 65%
+  );
+  transform: translateX(-30%);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.thumb:hover::before,
+:global(.MuiPaper-root):hover .thumb::before {
+  transform: translateX(30%);
+}
+
+.glyph {
+  position: relative;
+  z-index: 3;
+  color: rgba(255, 255, 255, 0.92);
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.18));
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:global(.MuiPaper-root):hover .glyph {
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thumb::before,
+  .glyph {
+    transition: none;
+  }
+}
